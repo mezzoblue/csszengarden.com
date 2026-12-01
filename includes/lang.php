@@ -16,7 +16,7 @@
     }
 
 
-    $supportedLang = array('zh-cn', 'zh-tw', 'nl', 'en', 'fr', 'de', 'ru');
+    $supportedLang = array('zh-cn', 'zh-tw', 'nl', 'en', 'fr', 'de', 'ru', 'es');
 
     // Create URL prepend for links
     if (in_array($lang, $supportedLang)) {
