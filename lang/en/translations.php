@@ -33,6 +33,7 @@
 	<li><a href=\"/tr/fr/\">French / Français</a></li>
 	<li><a href=\"/tr/de/\">German / Deutsch</a></li>
 	<li><a href=\"/tr/ru/\">Russian / Русский</a></li>
+	<li><a href=\"/tr/es/\">Spanish / Español</a></li>
 </ul>
 			",
 		),
