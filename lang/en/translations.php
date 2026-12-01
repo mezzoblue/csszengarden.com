@@ -26,14 +26,14 @@
 			"h3" => "Current languages",
 			"
 <ul>
-	<li><a href=\"/tr/zh-cn/\">Chinese (simplified) / 简化字</a></li>
-	<li><a href=\"/tr/zh-tw/\">Chinese (traditional) / 繁体字</a></li>
-	<li><a href=\"/tr/nl/\">Dutch / Nederlands</a></li>
+	<li><a href=\"/tr/zh-cn/\">简化字 (Simplified Chinese)</a></li>
+	<li><a href=\"/tr/zh-tw/\">繁体字 (Traditional Chinese)</a></li>
+	<li><a href=\"/tr/de/\">Deutsch (German)</a></li>
 	<li><a href=\"/\">English</a></li>
-	<li><a href=\"/tr/fr/\">French / Français</a></li>
-	<li><a href=\"/tr/de/\">German / Deutsch</a></li>
-	<li><a href=\"/tr/ru/\">Russian / Русский</a></li>
-	<li><a href=\"/tr/es/\">Spanish / Español</a></li>
+	<li><a href=\"/tr/es/\">Español (Spanish)</a></li>
+	<li><a href=\"/tr/fr/\">Français (French)</a></li>
+	<li><a href=\"/tr/nl/\">Nederlands (Dutch)</a></li>
+	<li><a href=\"/tr/ru/\">Русский (Russian)</a></li>
 </ul>
 			",
 		),
